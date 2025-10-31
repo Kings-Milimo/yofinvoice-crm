@@ -1,0 +1,1 @@
+import{s as f}from"./index-2898f57d.js";import{a5 as b,bY as e}from"./index-756ee375.js";const s=(c,r)=>b(()=>{if(!(r!=null&&r.query))return e(c);const a=e(c),t=e(r==null?void 0:r.query),u=Object.fromEntries(Object.entries(t).map(([m,y])=>[m,e(y)]));return`${a}${u?`?${f(u)}`:""}`});export{s as c};

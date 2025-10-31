@@ -1,0 +1,1 @@
+import{r as t}from"./index-756ee375.js";const e={PhysicalMeeting:"Physical Meeting",OnlineMeeting:"Online Meeting",FollowUps:"Follow Ups",Activity:"Activity",Other:"Other"},n=t(Object.values(e));export{n as t};

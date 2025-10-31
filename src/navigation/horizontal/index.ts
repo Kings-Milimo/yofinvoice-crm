@@ -1,0 +1,192 @@
+export default [
+  {
+    title: 'Home',
+    to: { name: 'home' },
+    icon: { icon: 'tabler-smart-home' },
+    action: 'manage',
+    subject: 'View Dashboard',
+  },
+  {
+    title: 'Customer Management',
+    icon: { icon: 'tabler-test-pipe-2' },
+    dashboard: ['crm'],
+    children: [
+      {
+        title: 'Contacts',
+        to: { name: 'pipeline-contacts-tab', params: { tab: 'Contacts' } },
+        action: 'manage',
+        subject: 'View Contact',
+      },
+      {
+        title: 'Leads',
+        to: { name: 'pipeline-leads-tab', params: { tab: 'Leads' } },
+        action: 'manage',
+        subject: 'View Lead',
+      },
+      {
+        title: 'Opportunity',
+        to: { name: 'pipeline-opportunity-tab', params: { tab: 'Opportunity' } },
+        action: 'manage',
+        subject: 'View Opportunity',
+      },
+      {
+        title: 'Closed',
+        to: { name: 'pipeline-closed-tab', params: { tab: 'Closed' } },
+        action: 'manage',
+        subject: 'View Closed',
+      },
+    ],
+  },
+  {
+    title: 'Vendor Management',
+    icon: { icon: 'tabler-test-pipe' },
+    action: 'manage',
+    subject: 'View Vendor Management',
+    children: [
+      {
+        title: 'New',
+        to: { name: 'vendors-new-new' },
+        action: 'manage',
+        subject: 'Add Initiator',
+      },
+      {
+        title: 'All',
+        to: { name: 'vendors-all-tab', params: { tab: 'All' } },
+        action: 'manage',
+        subject: 'View Vendor Management',
+      },
+      {
+        title: 'Initiator',
+        to: { name: 'vendors-purchase-tab', params: { tab: 'Purchase' } },
+        action: 'manage',
+        subject: 'View Initiator',
+      },
+      {
+        title: 'Procurement',
+        to: { name: 'vendors-procurement-tab', params: { tab: 'Procurement' } },
+        action: 'manage',
+        subject: 'View Procurement',
+      },
+      {
+        title: 'Legal',
+        to: { name: 'vendors-legal-tab', params: { tab: 'Legal' } },
+        action: 'manage',
+        subject: 'View Legal',
+      },
+      {
+        title: 'Finance',
+        to: { name: 'vendors-finance-tab', params: { tab: 'Finance' } },
+        action: 'manage',
+        subject: 'View Finance',
+      },
+      {
+        title: 'Directors',
+        to: { name: 'vendors-directors-tab', params: { tab: 'Directors' } },
+        action: 'manage',
+        subject: 'View Directors',
+      },
+      {
+        title: 'Vendors Master List',
+        to: { name: 'vendors-closed-tab', params: { tab: 'Closed' } },
+        action: 'manage',
+        subject: 'View Vendors Master List',
+      },
+    ],
+  },
+  {
+    title: 'Calendar',
+    icon: { icon: 'tabler-calendar' },
+    children: [
+      {
+        title: 'Schedules',
+        to: 'calendar-schedules',
+        action: 'manage',
+        subject: 'View Schedules',
+      },
+      {
+        title: 'Follow Ups',
+        to: 'calendar-followups',
+        action: 'manage',
+        subject: 'View Follow Ups',
+      },
+      {
+        title: 'Tasks',
+        to: { name: 'tasks' },
+        action: 'manage',
+        subject: 'View Tasks',
+      },
+    ],
+  },
+  {
+    title: 'Expense Management',
+    to: { name: 'expense-management' },
+    icon: { icon: 'tabler-cash-banknote' },
+    action: 'manage',
+    subject: 'View Expenses',
+  },
+  {
+    title: 'Reports',
+    icon: { icon: 'tabler-report' },
+    action: 'manage',
+    subject: 'View Reports',
+    children: [
+      {
+        title: 'Pipeline Stages',
+        to: 'reports-products',
+        action: 'manage',
+        subject: 'View Pipeline Stages Report',
+      },
+      {
+        title: 'Activity',
+        to: 'reports-activity',
+        action: 'manage',
+        subject: 'View Activity Report',
+      },
+      {
+        title: 'Conversion Analysis',
+        to: 'reports-convertion-analysis',
+        action: 'manage',
+        subject: 'View Conversion Analysis Report',
+      },
+    ],
+  },
+  {
+    title: 'Configurations',
+    to: { name: 'configurations' },
+    icon: { icon: 'tabler-settings' },
+    action: 'manage',
+    subject: 'View Configurations',
+    children: [
+      {
+        title: 'Users',
+        to: 'configurations-users',
+        action: 'manage',
+        subject: 'View Configurations',
+      },
+      {
+        title: 'Roles',
+        to: 'configurations-roles',
+        action: 'manage',
+        subject: 'View Configurations',
+      },
+      {
+        title: 'Documents',
+        to: 'configurations-documents',
+        action: 'manage',
+        subject: 'View Configurations',
+      },
+      {
+        title: 'Products',
+        to: 'configurations-products',
+        action: 'manage',
+        subject: 'View Configurations',
+      },
+      {
+        title: 'Industries',
+        to: 'configurations-industries',
+        action: 'manage',
+        subject: 'View Configurations',
+      },
+    ],
+  },
+]
